@@ -1,0 +1,13 @@
+This project demonstrates the process of data cleaning and preprocessing using the House Prices dataset from the Kaggle competition House Prices – Advanced Regression Techniques. The main objective of this project is to transform raw housing data into a clean and structured format suitable for machine learning models. Proper preprocessing is essential because real-world datasets often contain missing values, duplicates, outliers, and categorical variables that need to be converted into numerical form.
+
+The dataset consists of various numerical and categorical features describing residential homes, with SalePrice as the target variable. Initial exploration of the dataset was performed to understand its structure, data types, and overall quality. Duplicate records were checked and removed to ensure data integrity before further processing steps were applied.
+
+Handling missing values was an important part of preprocessing. Numerical columns with missing entries were filled using the mean value of the respective column, while categorical columns were filled using the most frequent category (mode). This approach preserves the dataset size and maintains statistical consistency without introducing bias.
+
+Outlier detection and removal were carried out using the Interquartile Range (IQR) method. Extreme values in numerical features were identified and filtered out to reduce skewness and improve the reliability of future machine learning models. Removing outliers helps prevent models from being influenced by abnormal data points.
+
+The dataset contained both numerical and categorical features, so feature classification was performed to separate them. Categorical variables were converted into numerical form using Label Encoding, allowing them to be used in machine learning algorithms that require numeric input. This step ensures all features are in a consistent and model-ready format.
+
+After preprocessing, the dataset was divided into input features (X) and the target variable (y), where SalePrice represents the prediction target. Correlation analysis was also conducted to identify features that have strong relationships with the target variable. Selecting highly correlated features helps improve model performance and reduces unnecessary complexity.
+
+Overall, this project presents a complete data preprocessing workflow including data cleaning, missing value handling, outlier removal, categorical encoding, and feature preparation. The final output is a cleaned and structured dataset that can be directly used for regression modeling and predictive analysis tasks in machine learning.
